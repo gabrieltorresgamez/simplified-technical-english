@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "simplified-technical-english",
+  "description": "ASD-STE100 Simplified Technical English writing skill for coding agents.",
+  "owner": {
+    "name": "Gabriel Torres Gamez",
+    "url": "https://github.com/gabrieltorresgamez"
+  },
+  "plugins": [
+    {
+      "name": "simplified-technical-english",
+      "description": "Write in ASD-STE100 Simplified Technical English — short sentences, active voice, one word per meaning.",
+      "source": "./",
+      "category": "writing"
+    }
+  ]
+}
